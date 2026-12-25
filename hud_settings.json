@@ -1,0 +1,72 @@
+{
+  "elements": {
+    "speed": {
+      "x": 314.25,
+      "y": -18.0,
+      "size": 1.0,
+      "show": true,
+      "align": "w"
+    },
+    "flaps": {
+      "x": -315.0,
+      "y": 50.0,
+      "size": 1.0,
+      "show": true,
+      "align": "e"
+    },
+    "gear": {
+      "x": -315.0,
+      "y": 100.0,
+      "size": 1.0,
+      "show": true,
+      "align": "e"
+    },
+    "height": {
+      "x": -315.0,
+      "y": -18.0,
+      "size": 1.0,
+      "show": true,
+      "align": "e"
+    },
+    "ground": {
+      "x": -315.0,
+      "y": -76.0,
+      "size": 1.0,
+      "show": true,
+      "align": "e"
+    },
+    "brake": {
+      "x": 315.0,
+      "y": 50.0,
+      "size": 1.0,
+      "show": true,
+      "align": "w"
+    },
+    "throttle": {
+      "x": 315.0,
+      "y": 100.0,
+      "size": 1.0,
+      "show": true,
+      "align": "w"
+    },
+    "bar": {
+      "x": 470.0,
+      "y": 28.0,
+      "size": 1.0,
+      "show": true
+    },
+    "ball": {
+      "x": -1163.0,
+      "y": 0.0,
+      "size": 1.0,
+      "show": true
+    }
+  },
+  "units": "metric",
+  "radar_dial": "auto",
+  "flip_roll": false,
+  "flip_pitch": false,
+  "hide_for_map": true,
+  "colour": "#5CFF7A",
+  "warning": "#FFB52E"
+}
